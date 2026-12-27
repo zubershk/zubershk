@@ -2,260 +2,178 @@
   "username": "zubershk",
   "widgets": [
     {
-      "name": "Codeweb-retro-grid Widget",
+      "widgetId": "wrapped-intro",
+      "name": "Wrapped-intro Widget",
+      "position": {
+        "x": 16,
+        "y": 16
+      },
       "size": {
-        "width": 800,
-        "height": 260
+        "width": 768,
+        "height": 190
       },
       "config": {
-        "link": "",
-        "hideBorder": false,
-        "sourceType": "avatar",
-        "devCardLink": "",
-        "displayMode": "both",
-        "animationType": "none",
-        "selectedTechs": [
-          "ts",
-          "js",
-          "html",
-          "css",
-          "bash",
-          "vue",
-          "py",
-          "java",
-          "docker",
-          "github",
-          "nextjs",
-          "mysql",
-          "pnpm",
-          "npm",
-          "githubactions",
-          "vscode",
-          "git",
-          "prisma",
-          "redis",
-          "mongodb",
-          "postgres",
-          "nodejs"
-        ],
-        "hideDecorations": false,
-        "animationPreviewKey": 5,
-        "technologies": [
-          "ts",
-          "js",
-          "html",
-          "css",
-          "bash",
-          "vue",
-          "py",
-          "java",
-          "docker",
-          "github",
-          "nextjs",
-          "mysql",
-          "pnpm",
-          "npm",
-          "githubactions",
-          "vscode",
-          "git",
-          "prisma",
-          "redis",
-          "mongodb",
-          "postgres",
-          "nodejs"
-        ],
-        "backgroundColor": "github-auto"
+        "wrapLocale": "en",
+        "wrapMetric": "contributions",
+        "wrapShowWave": true,
+        "wrapShowDisc": true,
+        "wrapShowRange": true,
+        "wrapPalette": "citrus"
       },
       "locked": false,
+      "visible": true,
       "zIndex": 1,
-      "visible": true,
-      "position": {
-        "x": 0,
-        "y": 0
-      },
-      "widgetId": "codeweb-retro-grid",
-      "instanceId": "widget_1790262332382_0"
+      "instanceId": "widget_1798380051013_0"
     },
     {
-      "name": "Codeweb-showcase-cards Widget",
+      "widgetId": "wrapped-top-languages",
+      "name": "Wrapped-top-languages Widget",
+      "position": {
+        "x": 16,
+        "y": 222
+      },
       "size": {
-        "width": 800,
-        "height": 220
+        "width": 476,
+        "height": 340
       },
       "config": {
-        "card1Icon": "Code",
-        "card1GifUrl": "https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZW95cTRnOXM1dTc1YTFwNjRkcGNkN2RqYjdhdTB3NTc3NDFiNjFxYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/h58dtf5vTpjulO4M5o/giphy.gif",
-        "lockAspectRatio": false
+        "wrapLocale": "en"
       },
       "locked": false,
+      "visible": true,
+      "zIndex": 2,
+      "instanceId": "widget_1798380051013_1"
+    },
+    {
+      "widgetId": "wrapped-receipt",
+      "name": "Wrapped-receipt Widget",
+      "position": {
+        "x": 508,
+        "y": 222
+      },
+      "size": {
+        "width": 276,
+        "height": 340
+      },
+      "config": {
+        "wrapLocale": "en"
+      },
+      "locked": false,
+      "visible": true,
       "zIndex": 3,
-      "visible": true,
-      "position": {
-        "x": 0,
-        "y": 276
-      },
-      "widgetId": "codeweb-showcase-cards",
-      "instanceId": "widget_1790262332382_1"
+      "instanceId": "widget_1798380051013_2"
     },
     {
-      "name": "Controlplane-foundry Widget",
+      "widgetId": "wrapped-total-commits",
+      "name": "Wrapped-total-commits Widget",
+      "position": {
+        "x": 16,
+        "y": 578
+      },
       "size": {
-        "width": 800,
-        "height": 330
+        "width": 768,
+        "height": 210
       },
       "config": {
-        "layoutType": "hero",
-        "accentColor": "#e6fbfb",
-        "customTitle": "",
-        "animationSpeed": 0.5,
-        "secondaryColor": "#8a8a8a",
-        "selectedRepos": []
+        "wrapLocale": "en"
       },
       "locked": false,
-      "zIndex": 4,
       "visible": true,
-      "position": {
-        "x": 0,
-        "y": 588
-      },
-      "widgetId": "controlplane-foundry",
-      "instanceId": "widget_1790262535832"
+      "zIndex": 4,
+      "instanceId": "widget_1798380051013_3"
     },
     {
-      "name": "Contribution-snake Widget",
+      "widgetId": "wrapped-persona",
+      "name": "Wrapped-persona Widget",
+      "position": {
+        "x": 16,
+        "y": 804
+      },
       "size": {
-        "width": 800,
+        "width": 376,
         "height": 250
       },
       "config": {
-        "theme": "dark",
-        "backgroundColor": "#060606"
+        "wrapLocale": "en"
       },
       "locked": false,
+      "visible": true,
       "zIndex": 5,
-      "visible": true,
-      "position": {
-        "x": 0,
-        "y": 934
-      },
-      "widgetId": "contribution-snake",
-      "instanceId": "widget_1790263153148"
+      "instanceId": "widget_1798380051013_4"
     },
     {
-      "name": "Profile-trophy Widget",
+      "widgetId": "wrapped-top-repo",
+      "name": "Wrapped-top-repo Widget",
+      "position": {
+        "x": 408,
+        "y": 804
+      },
       "size": {
-        "width": 800,
-        "height": 200
+        "width": 376,
+        "height": 250
       },
       "config": {
-        "row": 1,
-        "noBg": true,
-        "column": 4,
-        "noFrame": true,
-        "hideBorder": false,
-        "borderColor": "github-auto",
-        "hideDecorations": false,
-        "theme": "gruvbox",
-        "backgroundColor": "#060606"
+        "wrapLocale": "en"
       },
       "locked": false,
+      "visible": true,
       "zIndex": 6,
-      "visible": true,
-      "position": {
-        "x": 0,
-        "y": 1200
-      },
-      "widgetId": "profile-trophy",
-      "instanceId": "widget_1790263155186"
+      "instanceId": "widget_1798380051013_5"
     },
     {
-      "name": "Codeweb-social-badge Widget",
-      "size": {
-        "width": 800,
-        "height": 44
-      },
-      "config": {
-        "showText": true,
-        "platforms": [
-          "github",
-          "linkedin",
-          "gmail",
-          "portfolio"
-        ],
-        "showIcons": true,
-        "staticMode": false,
-        "label_gmail": "zubershaikh7232@gmail.com",
-        "label_github": "zubershk",
-        "label_linkedin": "zubershk",
-        "label_portfolio": "www.zubershaikh.dev"
-      },
-      "locked": false,
-      "zIndex": 6,
-      "visible": true,
+      "widgetId": "wrapped-eras",
+      "name": "Wrapped-eras Widget",
       "position": {
-        "x": 0,
-        "y": 521
+        "x": 16,
+        "y": 1070
       },
-      "widgetId": "codeweb-social-badge",
-      "instanceId": "widget_1790263472717"
-    },
-    {
-      "name": "Readme-quotes Widget",
       "size": {
-        "width": 784,
-        "height": 176
+        "width": 768,
+        "height": 244
       },
       "config": {
-        "quoteType": "quote-day",
-        "theme": "dark",
-        "lockAspectRatio": false
+        "wrapLocale": "en"
       },
       "locked": false,
+      "visible": true,
       "zIndex": 7,
-      "visible": true,
-      "position": {
-        "x": 0,
-        "y": 1416
-      },
-      "widgetId": "readme-quotes",
-      "instanceId": "widget_1790264263995"
+      "instanceId": "widget_1798380051013_6"
     },
     {
-      "instanceId": "widget_1790275757489",
-      "widgetId": "codeweb-minimal-badge",
-      "name": "Codeweb-minimal-badge Widget",
+      "widgetId": "wrapped-summary",
+      "name": "Wrapped-summary Widget",
       "position": {
-        "x": 0,
-        "y": 1608
+        "x": 16,
+        "y": 1330
       },
       "size": {
-        "width": 800,
-        "height": 44
+        "width": 768,
+        "height": 250
       },
       "config": {
-        "suffix": ".",
-        "backgroundColor": "#060606"
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
-      "zIndex": 8
+      "zIndex": 8,
+      "instanceId": "widget_1798380051013_7"
     }
   ],
   "globalStyles": {
+    "backgroundColor": "#0B0B0D",
+    "textColor": "#FFFFFF",
+    "accentColor": "#C6F432",
+    "borderColor": "#2D0F59",
+    "fontFamily": "'Inter Tight', 'Helvetica Neue', Arial, sans-serif",
+    "borderRadius": 16,
     "padding": 24,
-    "textColor": "#d6e0f0",
     "themeMode": "dark",
-    "fontFamily": "'JetBrains Mono', monospace",
-    "accentColor": "#6cc382",
-    "borderColor": "transparent",
-    "borderRadius": 0,
-    "templateStyle": "codeweb",
-    "backgroundColor": "transparent"
+    "templateStyle": "wrapped"
   },
-  "templateId": "codeweb",
+  "templateId": "wrapped",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1790615014347_7z5vz",
-    "updatedAt": "2026-09-28T17:03:38.955Z"
+    "revision": "rev_1798380114076_d3nhe",
+    "updatedAt": "2026-12-27T14:01:57.450Z"
   }
 }
