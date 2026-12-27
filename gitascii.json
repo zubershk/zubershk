@@ -37,7 +37,11 @@
         "height": 340
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapRank": "repos",
+        "wrapPercent": true,
+        "wrapShowDecor": true,
+        "wrapHideLangs": []
       },
       "locked": false,
       "visible": true,
@@ -56,7 +60,8 @@
         "height": 340
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapReceipt": "activity"
       },
       "locked": false,
       "visible": true,
@@ -75,7 +80,9 @@
         "height": 210
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapShowValues": true,
+        "wrapChart": "weeks"
       },
       "locked": false,
       "visible": true,
@@ -94,7 +101,8 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapPeak": "day"
       },
       "locked": false,
       "visible": true,
@@ -113,7 +121,11 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapSort": "stars",
+        "wrapShowStats": true,
+        "wrapShowBar": true,
+        "wrapShowDisc": true
       },
       "locked": false,
       "visible": true,
@@ -151,12 +163,35 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en"
+        "wrapLocale": "en",
+        "wrapPalette": "citrus",
+        "wrapDays": 365
       },
       "locked": false,
       "visible": true,
       "zIndex": 8,
       "instanceId": "widget_1798380051013_7"
+    },
+    {
+      "instanceId": "widget_8691f768-7ec8-4d7c-acd0-4d0d0d29762d",
+      "widgetId": "contribution-snake",
+      "name": "Contribution-snake Widget",
+      "position": {
+        "x": 0,
+        "y": 1596
+      },
+      "size": {
+        "width": 800,
+        "height": 250
+      },
+      "config": {
+        "branch": "output",
+        "hideBorder": false,
+        "hideDecorations": false
+      },
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
     }
   ],
   "globalStyles": {
@@ -173,7 +208,7 @@
   "templateId": "wrapped",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798380114076_d3nhe",
-    "updatedAt": "2026-12-27T14:01:57.450Z"
+    "revision": "rev_1798382652078_ron38",
+    "updatedAt": "2026-12-27T14:44:15.568Z"
   }
 }
