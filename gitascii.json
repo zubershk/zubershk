@@ -159,7 +159,7 @@
       "name": "Codeweb-minimal-badge Widget",
       "position": {
         "x": 0,
-        "y": 1806
+        "y": 1596
       },
       "size": {
         "width": 800,
@@ -169,23 +169,6 @@
       "locked": false,
       "visible": true,
       "zIndex": 9
-    },
-    {
-      "instanceId": "widget_a8f420ec-e862-4736-a438-a8d62c001378",
-      "widgetId": "profile-trophy",
-      "name": "Profile-trophy Widget",
-      "position": {
-        "x": 0,
-        "y": 1588
-      },
-      "size": {
-        "width": 800,
-        "height": 200
-      },
-      "config": {},
-      "locked": false,
-      "visible": true,
-      "zIndex": 10
     }
   ],
   "globalStyles": {
@@ -202,7 +185,7 @@
   "templateId": "wrapped",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798651064316_0ym4o",
-    "updatedAt": "2026-12-30T17:17:52.905Z"
+    "revision": "rev_1798651630868_htvvr",
+    "updatedAt": "2026-12-30T17:27:15.470Z"
   }
 }
