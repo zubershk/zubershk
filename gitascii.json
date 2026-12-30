@@ -152,6 +152,40 @@
       "visible": true,
       "zIndex": 8,
       "instanceId": "widget_1798649793411_7"
+    },
+    {
+      "instanceId": "widget_ddd4398f-a007-4387-bb4b-5c39d2c14c65",
+      "widgetId": "codeweb-minimal-badge",
+      "name": "Codeweb-minimal-badge Widget",
+      "position": {
+        "x": 0,
+        "y": 1806
+      },
+      "size": {
+        "width": 800,
+        "height": 44
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 9
+    },
+    {
+      "instanceId": "widget_a8f420ec-e862-4736-a438-a8d62c001378",
+      "widgetId": "profile-trophy",
+      "name": "Profile-trophy Widget",
+      "position": {
+        "x": 0,
+        "y": 1588
+      },
+      "size": {
+        "width": 800,
+        "height": 200
+      },
+      "config": {},
+      "locked": false,
+      "visible": true,
+      "zIndex": 10
     }
   ],
   "globalStyles": {
@@ -168,7 +202,7 @@
   "templateId": "wrapped",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798649797232_1a2te",
-    "updatedAt": "2026-12-30T16:56:40.349Z"
+    "revision": "rev_1798651064316_0ym4o",
+    "updatedAt": "2026-12-30T17:17:52.905Z"
   }
 }
