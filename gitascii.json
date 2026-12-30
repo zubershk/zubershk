@@ -13,18 +13,12 @@
         "height": 190
       },
       "config": {
-        "wrapLocale": "en",
-        "wrapMetric": "contributions",
-        "wrapShowWave": true,
-        "wrapShowDisc": true,
-        "wrapShowRange": true,
-        "wrapPalette": "citrus",
-        "backgroundColor": "github-auto"
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
       "zIndex": 1,
-      "instanceId": "widget_1798380051013_0"
+      "instanceId": "widget_1798649793411_0"
     },
     {
       "widgetId": "wrapped-top-languages",
@@ -38,16 +32,12 @@
         "height": 340
       },
       "config": {
-        "wrapLocale": "en",
-        "wrapRank": "repos",
-        "wrapPercent": true,
-        "wrapShowDecor": true,
-        "wrapHideLangs": []
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
       "zIndex": 2,
-      "instanceId": "widget_1798380051013_1"
+      "instanceId": "widget_1798649793411_1"
     },
     {
       "widgetId": "wrapped-receipt",
@@ -61,13 +51,12 @@
         "height": 340
       },
       "config": {
-        "wrapLocale": "en",
-        "wrapReceipt": "activity"
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
       "zIndex": 3,
-      "instanceId": "widget_1798380051013_2"
+      "instanceId": "widget_1798649793411_2"
     },
     {
       "widgetId": "wrapped-total-commits",
@@ -81,14 +70,12 @@
         "height": 210
       },
       "config": {
-        "wrapLocale": "en",
-        "wrapShowValues": true,
-        "wrapChart": "weeks"
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
       "zIndex": 4,
-      "instanceId": "widget_1798380051013_3"
+      "instanceId": "widget_1798649793411_3"
     },
     {
       "widgetId": "wrapped-persona",
@@ -102,13 +89,12 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en",
-        "wrapPeak": "day"
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
       "zIndex": 5,
-      "instanceId": "widget_1798380051013_4"
+      "instanceId": "widget_1798649793411_4"
     },
     {
       "widgetId": "wrapped-top-repo",
@@ -122,16 +108,12 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en",
-        "wrapSort": "stars",
-        "wrapShowStats": true,
-        "wrapShowBar": true,
-        "wrapShowDisc": true
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
       "zIndex": 6,
-      "instanceId": "widget_1798380051013_5"
+      "instanceId": "widget_1798649793411_5"
     },
     {
       "widgetId": "wrapped-eras",
@@ -150,7 +132,7 @@
       "locked": false,
       "visible": true,
       "zIndex": 7,
-      "instanceId": "widget_1798380051013_6"
+      "instanceId": "widget_1798649793411_6"
     },
     {
       "widgetId": "wrapped-summary",
@@ -164,35 +146,12 @@
         "height": 250
       },
       "config": {
-        "wrapLocale": "en",
-        "wrapPalette": "citrus",
-        "wrapDays": 365
+        "wrapLocale": "en"
       },
       "locked": false,
       "visible": true,
       "zIndex": 8,
-      "instanceId": "widget_1798380051013_7"
-    },
-    {
-      "instanceId": "widget_8691f768-7ec8-4d7c-acd0-4d0d0d29762d",
-      "widgetId": "contribution-snake",
-      "name": "Contribution-snake Widget",
-      "position": {
-        "x": 0,
-        "y": 1596
-      },
-      "size": {
-        "width": 800,
-        "height": 250
-      },
-      "config": {
-        "branch": "output",
-        "hideBorder": false,
-        "hideDecorations": false
-      },
-      "locked": false,
-      "visible": true,
-      "zIndex": 9
+      "instanceId": "widget_1798649793411_7"
     }
   ],
   "globalStyles": {
@@ -209,7 +168,7 @@
   "templateId": "wrapped",
   "profileSlug": "default",
   "metadata": {
-    "revision": "rev_1798649726878_vst3m",
-    "updatedAt": "2026-12-30T16:55:30.183Z"
+    "revision": "rev_1798649797232_1a2te",
+    "updatedAt": "2026-12-30T16:56:40.349Z"
   }
 }
